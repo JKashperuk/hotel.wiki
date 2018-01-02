@@ -1,4 +1,4 @@
-The table 'address' stores the addresses of hotels and contains such fields and its types as:
+The table 'address' stores the address of hotels and contains such fields and its types as:
 
 | Field Name | Type     |
 | ---------- |----------|
@@ -8,4 +8,4 @@ The table 'address' stores the addresses of hotels and contains such fields and 
 | street     | String	|
 | building   | String   |
 
-As we use MongoDB id has type ObjectID. The fields country, city, street and building store String values such as country name, city name, street name and building number.
+As we use MongoDB, the id has type ObjectID. The fields country, city, street and building store String values such as country name, city name, street name, and building number.
