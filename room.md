@@ -1,4 +1,4 @@
-The table 'room' stores the information about room and contains such fields and its types as:
+The table 'room' stores the information about rooms and contains such fields and its types as:
 
 | Field Name 	      | Type 	 |
 |---------------------|----------|
@@ -9,4 +9,4 @@ The table 'room' stores the information about room and contains such fields and 
 | price		      | Number	 |
 | aditional_service[] | String	 |
 
-As we use MongoDB id has type ObjectID. The field hotel_id stores the hotel id of the room. The fields type_of_room stores information about room type (Lux, Halflux, Standard, Economy). The guest_amount stores number of guest that can live in the room. And field price stores price of the room. The aditional_services stores array of room aditional services (wifi, bar, TV etc.).
+As we use MongoDB, the id has the type ObjectID. The field hotel_id stores the hotel id of the room. The field type_of_room stores information about the type of the room (Lux, Halflux, Standard, Economy). The field guest_amount stores the number of guests that can live in the room. And the field price stores the price of the room. The field aditional_services stores the array of additional services for a room(wifi, bar, TV etc.).
