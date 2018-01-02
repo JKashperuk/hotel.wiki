@@ -1,4 +1,4 @@
-The table 'Address' stores the addresses of hotels and contains such fields and its types as:
+The table 'address' stores the addresses of hotels and contains such fields and its types as:
 
 | Field Name | Type     |
 | ---------- |----------|
