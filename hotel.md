@@ -8,4 +8,4 @@ The table 'hotel' stores the information about hotels and contains such fields a
 | phone    	      | String	 |
 | aditional_service[] | String	 |
 
-As we use MongoDB id has type ObjectID. The field address_id stores the hotel address id. The fields name and phone store hotel name and phone. The aditional_services stores array of hotel aditional services (wifi, bar, TV etc.).
+As we use MongoDB, the id has the type ObjectID. The field address_id stores the hotel address id. The fields name and phone store the name of the hotel and its phone. The aditional_services stores an array of the hotel additional services (wifi, bar, TV etc.).
